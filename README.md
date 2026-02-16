@@ -1,5 +1,5 @@
 ### Tarkov Relay
-Tarkov Relay is a (hopefully) high-performance, lightweight Electron-based intelligence tool designed for Escape From Tarkov.
+Tarkov Relay is a (hopefully) high-performance, lightweight intelligence tool designed for Escape From Tarkov.
 It provides a tactical map overlay and live relay services without interacting with game memory, ensuring a safe, "outside the wire" experience.
 
 ### Key Features
@@ -7,13 +7,6 @@ It provides a tactical map overlay and live relay services without interacting w
 - Live Relay Uplink: Real-time socket-based communication for squad-sync.
 - Discord Login (optional): To display Avatars and actual Username in Squadlist or on Pings.
 - Discord RPC: because why not?
-- Integrated Auto-Updater: Seamless version patching vir GitHub Release.
-
-### Tech Stackk
-- Frontend: HTML5, JS, TailwindCSS, DaisyUI
-- Desktop Framework: Electron
-- Communication: Socket.io
-- Integrations: Discord
 
 ### Installation
 1. Navigate to the [Releases](https://github.com/jxcsx/tarkov_leaflet/releases "Releases") page.
