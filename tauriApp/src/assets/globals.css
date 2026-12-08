@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+    --color-tarkov-accent: oklch(0.7561 0.0293 111.51);
+    --color-tt-danger: oklch(0.6034 0.1448 51.03);
+    --color-tt-accent: oklch(0.8614 0.0638 99.67);
+    --color-tt-secaccent: oklch(0.6342 0.0526 83.12);
+}
+
+@plugin "daisyui" {
+    themes: tarkovRelay --default;
+}
+
+@plugin "daisyui/theme" {
+    name: "tarkovRelay";
+    default: true;
+    prefersdark: true;
+    color-scheme: "dark";
+    --color-base-100: oklch(24.353% 0 0);
+    --color-base-200: oklch(22.648% 0 0);
+    --color-base-300: oklch(20.944% 0 0);
+    --color-base-content: oklch(84.87% 0 0);
+    --color-primary: oklch(41.703% 0.099 251.473);
+    --color-primary-content: oklch(88.34% 0.019 251.473);
+    --color-secondary: oklch(37% 0 0);
+    --color-secondary-content: oklch(98% 0.003 247.858);
+    --color-accent: oklch(67.271% 0.167 35.791);
+    --color-accent-content: oklch(13.454% 0.033 35.791);
+    --color-neutral: oklch(27.441% 0.013 253.041);
+    --color-neutral-content: oklch(85.488% 0.002 253.041);
+    --color-info: oklch(62.616% 0.143 240.033);
+    --color-info-content: oklch(12.523% 0.028 240.033);
+    --color-success: oklch(70.226% 0.094 156.596);
+    --color-success-content: oklch(14.045% 0.018 156.596);
+    --color-warning: oklch(77.482% 0.115 81.519);
+    --color-warning-content: oklch(15.496% 0.023 81.519);
+    --color-error: oklch(51.61% 0.146 29.674);
+    --color-error-content: oklch(90.322% 0.029 29.674);
+    --radius-selector: 0rem;
+    --radius-field: 0.25rem;
+    --radius-box: 0.25rem;
+    --size-selector: 0.25rem;
+    --size-field: 0.25rem;
+    --border: 1px;
+    --depth: 0;
+    --noise: 0;
+}
+
+:root {
+    background-color: rgba(0, 0, 0, 0.466) !important;
+    font-family: 'Bender Regular';
+}
+
+@font-face {
+    font-family: 'Exo2 Regular';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Bender Regular'), url('./fonts/Exo/Exo2-Regular.ttf') format('woff');
+}
+
+@font-face {
+    font-family: 'Bender Regular';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Bender Regular'), url('./fonts/Bender/Bender.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Bender Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Bender Italic'), url('./fonts/Bender/Bender-Italic.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Bender Light';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Bender Light'), url('./fonts/Bender/Bender-Light.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Bender Light Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Bender Light Italic'), url('./fonts/Bender/Bender-LightItalic.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Bender Bold';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Bender Bold'), url('./fonts/Bender/Bender-Bold.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Bender Bold Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Bender Bold Italic'), url('./fonts/Bender/Bender-BoldItalic.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Bender Black';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Bender Black'), url('./fonts/Bender/Bender-Black.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Bender Black Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Bender Black Italic'), url('./fonts/Bender/Bender-BlackItalic.woff') format('woff');
+}
